@@ -37,9 +37,7 @@ The developer is not responsible for any system instability, data loss or other 
 
 ## 🔄 Updates
 
-The application includes an update checker that allows users to check for newer versions.
-
-Visit the repository to find the latest releases and updates.
+The Application is always being updatet, to stay up to date just always chech for a update. To report issues just go to the Report tab.
 
 ## 👨‍💻 Developer
 
