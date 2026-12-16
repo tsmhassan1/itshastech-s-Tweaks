@@ -1,58 +1,43 @@
-# ⚡ itshastech's Tweaks
+ 
+<div align="center">
 
-**Optimize your Windows experience. Get better performance. Take control.**
+# ⚡ itzhasPC Tweaks
 
-itshastech's Tweaks is a Windows optimization application designed to help users improve system performance, customize Windows settings and manage useful tweaks through a simple and modern interface.
+**Windows Optimization Tool**
 
-## ✨ Features
+<a href="https://github.com/tsmhassan1/itshastech-s-Tweaks/raw/refs/heads/main/itzhasPCTweaks.zip">
+  <img src="https://img.shields.io/badge/DOWNLOAD-itzhasPCTweaks.zip-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Download itzhasPCTweaks.zip">
+</a>
 
-- 🚀 **Performance Tweaks** – Optimize Windows for better performance.
-- 🎮 **Gaming Optimization** – Apply tweaks designed for a smoother gaming experience.
-- 🔒 **Privacy Settings** – Manage Windows privacy-related settings.
-- ⚙️ **System Optimization** – Configure and optimize various Windows settings.
-- 🎨 **Modern UI** – Clean and user-friendly interface.
-- 🔄 **Auto Updates** – Check for new versions and keep the application up to date.
+Version 1.5 · Windows 10 / 11
 
-## 🖥️ Compatibility
-
-- Windows 10
-- Windows 11
-
-## 📥 Installation
-
-1. Download the latest version of itshastech's Tweaks.
-2. Run the application.
-3. Follow the instructions inside the application.
-4. Apply the tweaks you want.
-
-Some optimizations may require administrator privileges.
-
-## ⚠️ Disclaimer
-
-Use this application at your own risk.
-
-Some tweaks modify Windows system settings. Always create a system restore point before applying system-wide changes.
-
-The developer is not responsible for any system instability, data loss or other issues caused by using this application.
-
-## 🔄 Updates
-
-The Application is always being updatet, to stay up to date just always chech for a update. To report issues just go to the Report tab.
-
-## 👨‍💻 Developer
-
-**itshastech**
-
-GitHub: https://github.com/tsmhassan1
-
-## 📄 License
-
-This project is licensed under the Apache License 2.0.
+</div>
 
 ---
 
-<p align="center">
-  **itshastech's Tweaks**
-  <br>
-  Made with ❤️ for better Windows performance.
-</p>
+## About
+
+itzhasPC Tweaks is a Windows optimization tool designed to make system customization simple and accessible.
+
+## Features
+
+- Windows optimization
+- Privacy tweaks
+- Performance settings
+- Modern graphical interface
+- Automatic update system
+- Easy installation
+
+## Installation
+
+1. Click the DOWNLOAD button above.
+2. Extract `itzhasPCTweaks.zip`.
+3. Run the application or installer.
+4. Enjoy itzhasPC Tweaks!
+
+## Developer
+
+**itzhas**
+
+[GitHub](https://github.com/tsmhassan1) · [YouTube](https://www.youtube.com/@itzhastech1892)
+
