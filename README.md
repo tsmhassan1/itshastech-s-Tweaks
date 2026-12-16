@@ -15,25 +15,81 @@ Version 0.1 · Windows 10 / 11
 
 ---
 
-## About
+✨ About
 
-itzhasPC Tweaks is a Windows optimization tool designed to make system customization simple and accessible.
+itzhasPC Tweaks is a Windows optimization application designed to make system customization easier.
 
-## Features
+The goal is to provide useful Windows tweaks and system tools through a simple, modern interface.
 
-- Windows optimization
-- Privacy tweaks
-- Performance settings
-- Modern graphical interface
-- Automatic update system
-- Easy installation
+🛠️ Features
 
-## Installation
+Windows optimization tools
 
-1. Click the DOWNLOAD button above.
-2. Extract `itzhasPCTweaks.zip`.
-3. Run the application or installer.
-4. Enjoy itzhasPC Tweaks!
+Privacy and system settings
+
+Performance-related tweaks
+
+Easy-to-use graphical interface
+
+Automatic update checking
+
+Simple Windows installer
+
+Available features depend on the current application version.
+
+📥 Installation
+
+Download the ZIP or Windows installer.
+
+Extract the ZIP if you downloaded the source code.
+
+Run the installer if you downloaded the Windows version.
+
+Follow the installation instructions.
+
+Launch itzhasPC Tweaks.
+
+🔄 Updates
+
+itzhasPC Tweaks supports automatic update checking.
+
+The application checks the GitHub update information and notifies you when a newer version is available.
+
+💻 Requirements
+
+Windows 10 or Windows 11
+
+64-bit Windows
+
+Administrator permissions for tweaks that modify protected system settings
+
+⚠️ Disclaimer
+
+Some tweaks modify Windows system settings.
+
+Create a restore point before applying system modifications.
+
+Only apply tweaks you understand.
+
+Some changes may require a restart.
+
+The developer is not responsible for problems caused by incorrect system modifications.
+
+📜 License
+
+This project is licensed under the Apache License 2.0.
+
+See LICENSE for details.
+
+👨‍💻 Developer
+
+itzhas
+
+YouTube: @itzhastech1892
+
+GitHub: tsmhassan1
+
+Made with ❤️ by itzhas
 
 ## Developer
 
