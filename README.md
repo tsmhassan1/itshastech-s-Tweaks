@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/DOWNLOAD-itzhasPCTweaks.zip-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Download itzhasPCTweaks.zip">
 </a>
 
-Version 1.5 · Windows 10 / 11
+Version 0.1 · Windows 10 / 11
 
 </div>
 
