@@ -5,7 +5,7 @@
 
 **Windows Optimization Tool**
 
-<a href="https://github.com/tsmhassan1/itshastech-s-Tweaks/raw/refs/heads/main/itzhasPCTweaks.zip">
+<a href="https://github.com/tsmhassan1/itshastech-s-Tweaks/raw/refs/heads/main/itzhasPC-Tweaks.zip">
   <img src="https://img.shields.io/badge/DOWNLOAD-itzhasPCTweaks.zip-2457A6?style=for-the-badge&logo=github&logoColor=white" alt="Download itzhasPCTweaks.zip">
 </a>
 
