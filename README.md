@@ -6,10 +6,10 @@
 **Windows Optimization Tool**
 
 <a href="https://github.com/tsmhassan1/itshastech-s-Tweaks/raw/refs/heads/main/itzhasPCTweaks.zip">
-  <img src="https://img.shields.io/badge/DOWNLOAD-itzhasPCTweaks.zip-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Download itzhasPCTweaks.zip">
+  <img src="https://img.shields.io/badge/DOWNLOAD-itzhasPCTweaks.zip-2457A6?style=for-the-badge&logo=github&logoColor=white" alt="Download itzhasPCTweaks.zip">
 </a>
 
-Version 0.1 · Windows 10 / 11
+Version 1 · Windows 10 / 11
 
 </div>
 
