@@ -17,7 +17,7 @@ Version 2 · Windows 10 / 11
 
 ✨ About
 
- • itzhasPC Tweaks is a Windows optimization application designed to make system customization easier.
+  •  itzhasPC Tweaks is a Windows optimization application designed to make system customization easier.
 
  • The goal is to provide useful Windows tweaks and system tools through a simple, modern interface.
 
