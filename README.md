@@ -93,7 +93,7 @@ Made with ❤️ by itzhas
 
 ## Developer
 
-**itzhas**
+                                                                                                **itzhas**
 
 [GitHub](https://github.com/tsmhassan1) · [YouTube](https://www.youtube.com/@itzhastech1892)
 
